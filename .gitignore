@@ -1,0 +1,33 @@
+# Virtual environments
+.venv/
+venv/
+.venv*/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+
+# Generated FAISS index
+tcs_doc_index/
+
+# PDF documents
+docs/*.pdf
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local modernization tooling
+.github/modernize/
